@@ -1,0 +1,108 @@
+body {
+    font-family: Arial;
+    background-color: #cd6809a7;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(148, 79, 7);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 5px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #f2f1f1;
+}
+
+th {
+    background-color: #ff8801e6;
+    color: rgb(0, 0, 0);
+}
+
+td {
+    background-color: #0cebff;
+}
+
+th,
+td {
+    border: 1px solid #1685ca;
+    padding: 10px;
+    text-align: center;
+}
+
+
+tr:nth-child(even) {
+    background-color: #052938;
+}
+
+
+tr:hover {
+    background-color: #ffeaa7;
+}
+
+
+form {
+    width: 60%;
+    margin: auto;
+    background: rgba(12, 175, 25, 0.882);
+    padding: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    margin: 5px 0;
+}
+
+button {
+    padding: 5px 10px;
+}
+
+footer {
+    text-align: center;
+    background: rgb(225, 163, 7);
+    color: rgb(14, 6, 4);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 720px) {
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    header h2 {
+        font-size: 18px;
+    }
+}
